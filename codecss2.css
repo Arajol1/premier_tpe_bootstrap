@@ -1,0 +1,51 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+h1, h3, h5 {
+  color: black;
+}
+
+.police {
+  font-family: 'Satisfy', cursive;
+}
+
+.int_banderole {
+  background: url('ressources/PXL_20250516_104154703.jpg') no-repeat center bottom;
+  background-size: cover;
+  height: 400px;
+  width: 100%;
+}
+
+.form-label {
+  color: rgb(88, 88, 88);
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer p, footer h5 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+footer .fas, footer .fab {
+  vertical-align: middle;
+}
+
+.card-body p, .avis p {
+  color: black;
+}
+
+.fw-bold {
+  color: #59affa;
+}
+
+.lespropos:hover,
+.divfiliere:hover,
+.avis:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}

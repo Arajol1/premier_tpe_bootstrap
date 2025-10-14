@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../frameworks/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">    
+    <link rel="stylesheet" href="codecss2.css">
+    <title>premier prototype bootstrap</title>
+</head>
+<body class="d-flex flex-column align-items-center">
+<nav class="navbar navbar-expand-lg bg-body-tertiary w-100 fixed-top">
+  <div class="container-fluid ">
+    <a class="navbar-brand" href="#">Rigueur et precision</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Acceuil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">A propos</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Contact
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">login</a></li>
+            <li><a class="dropdown-item" href="#">contact</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">contact</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="int_banderole d-flex align-items-center w-100 my-5" style="height:400px;">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h1>Bienvenue à la <span class="text-success police">formation professionnelle</span> GID</h1>
+        <p>Augmente tes connaissances et tes compétences grâce à notre formation de qualité.</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <button class="btn btn-success">Galerie</button>
+      </div>
+    </div>
+  </div>
+</div>
+  <h1 class="h1page text-center">A <span class="police text-success">propos </span>de nous</h1>
+
+<div class="apropos d-flex justify-content-around flex-wrap" style="width: 100%;">
+  <div class="card lespropos shadow" style="width: 30%; min-width: 250px; height: 230px; transition: transform 0.3s;">
+    <div class="card-header bg-success d-flex align-items-center justify-content-center" style="height: 20%;">
+      <i class="fa-solid fa-key me-2" style="font-size: 25px;"></i>
+      <h5 class="mb-0">OBJECTIFS</h5>
+    </div>
+    <div class="card-body" style="overflow-y: auto; padding: 10px;">
+      <p> 
+        Former des spécialistes en Génie Informatique et Décisionnel capables de :<br> 
+        - Développer des logiciels <br> 
+        - Administrer des bases de données <br> 
+        - Gérer des réseaux informatiques <br>
+        - Concevoir des systèmes d’aide à la décision <br>  
+        - Mettre en œuvre des solutions de Business Intelligence <br>
+      </p>
+    </div>
+  </div>
+
+  <div class="card lespropos shadow" style="width: 30%; min-width: 250px; height: 230px; transition: transform 0.3s;">
+    <div class="card-header bg-success d-flex align-items-center justify-content-center" style="height: 20%;">
+      <i class="fa-solid fa-briefcase me-2" style="font-size: 25px;"></i>
+      <h5 class="mb-0">DÉBOUCHÉS</h5>
+    </div>
+    <div class="card-body" style="overflow-y: auto; padding: 10px;">
+      <p> 
+        Les diplômés peuvent exercer comme : <br>
+        - Technicien en génie informatique <br>
+        - Administrateur réseaux <br> 
+        - Administrateur bases de données <br> 
+        - Développeur web <br>
+        - Développeur logiciel <br>
+        - Chef de projet informatique <br> 
+        - Spécialiste en Business Intelligence <br> 
+        - Concepteur de systèmes décisionnels <br>
+      </p>
+    </div>
+  </div>
+
+  <div class="card lespropos shadow" style="width: 30%; min-width: 250px; height: 230px; transition: transform 0.3s;">
+    <div class="card-header bg-success d-flex align-items-center justify-content-center" style="height: 20%;">
+      <i class="fa-solid fa-folder-open me-2" style="font-size: 25px;"></i>
+      <h5 class="mb-0">CONDITIONS D’ADMISSION</h5>
+    </div>
+    <div class="card-body" style="overflow-y: auto; padding: 10px;">
+      <p> 
+        Sont admis : <br> 
+        - Les titulaires d’un Baccalauréat scientifique ou technique <br>
+        - Les titulaires du GCE A/L scientifique ou technique <br>   
+        - Les titulaires de diplômes équivalents <br>
+      </p>
+    </div>
+  </div>
+</div>
+  
+  <h1 class="h1page">Nos filieres</h1>
+<div class="filieres d-flex justify-content-around align-items-center flex-wrap w-100" style="height: 300px;">
+  <div class="divfiliere card shadow p-0 mb-3" style="width: 22%; min-width: 250px; height: 100%; border-radius: 5px; transition: transform 0.3s;">
+    <div class="d-flex align-items-center justify-content-around bg-success text-white" style="height: 20%; border-radius: 0.25rem 0.25rem 0 0;">
+      <i class="fa-solid fa-code fs-4"></i>
+      <h1 class="mb-0 fs-4">IDL</h1>
+      <img src="ressources/numero-1.png" alt="" style="width: 40px; height: 40px;">
+    </div>
+    <div class="card-body d-flex align-items-center justify-content-center p-2">
+      <p class="text-center text-black fs-5"  style="font-family: Georgia, 'Times New Roman', Times, serif; hyphens: auto;">
+        Concoit, developpe, texte et maintient des logiciels. Ses competences cles incluent la maitrise de plusieurs langages de programmation et une capacite de resolution de problemes complexes.
+      </p>
+    </div>
+  </div>
+
+  <div class="divfiliere card shadow p-0 mb-3" style="width: 22%; min-width: 250px; height: 100%; border-radius: 5px; transition: transform 0.3s;">
+    <div class="d-flex align-items-center justify-content-around bg-success text-white" style="height: 20%; border-radius: 0.25rem 0.25rem 0 0;">
+      <i class="fa-solid fa-wifi fs-4"></i>
+      <h1 class="mb-0 fs-4">ISR</h1>
+      <img src="ressources/numero-2.png" alt="" style="width: 40px; height: 40px;">
+    </div>
+    <div class="card-body d-flex align-items-center justify-content-center p-2">
+      <p class="text-center text-black fs-5" style="font-family: Georgia, 'Times New Roman', Times, serif; hyphens: auto;">
+        Protege les reseaux informatiques et les systemes d'information contre les menaces et attaques. Ses competences incluent la connnaisance des protocoles de securite et des systemes de detection d'intrusion.
+      </p>
+    </div>
+  </div>
+
+  <div class="divfiliere card shadow p-0 mb-3" style="width: 22%; min-width: 250px; height: 100%; border-radius: 5px; transition: transform 0.3s;">
+    <div class="d-flex align-items-center justify-content-around bg-success text-white" style="height: 20%; border-radius: 0.25rem 0.25rem 0 0;">
+      <i class="fa-solid fa-cloud-arrow-up fs-4"></i>
+      <h1 class="mb-0 fs-4">IDS</h1>
+      <img src="ressources/numero-3.png" alt="" style="width: 40px; height: 40px;">
+    </div>
+    <div class="card-body d-flex align-items-center justify-content-center p-2">
+      <p class="text-center text-black fs-5 overflow-auto " style="font-family: Georgia, 'Times New Roman', Times, serif;">
+        Collecte, analyse et interprete les donnees pour aider les organisations a prendre des decisions eclairees. Ses competences cles incluent la maitrise des langages de programmation comme le R ou le python et une bonne connaissance des methodes statistiques.
+      </p>
+    </div>
+  </div>
+</div>
+  <h1 class="h1page">Ce que les <span class="text-success police">etudiants </span>et <span class="text-success police">professeurs</span> disent</h1>
+<div class="les_avis d-flex justify-content-around flex-wrap w-100 gap-3">
+  <div class="avis card shadow p-3" style="width: 22%; min-width: 280px; transition: transform 0.3s;">
+    <span class="fs-4">⭐⭐⭐</span>
+    <p class="mt-2">
+      j'aime ce que GID propose car GID propose des choses que j'aime donc j'aimerais bien que GID ne propose pas des choses que j'aime pas sinon j'aimerai plus GID car j'aime pas quand on me propose ce que j'aime pas.
+    </p>
+    <div class="d-flex align-items-center gap-3 mt-3">
+      <img src="ressources/one-piece-d-luffy-grey-minimalist-desktop-wallpaper.jpg" alt="" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+      <p class="mb-0">
+        <span class="fw-bold">Le bercail du salut</span><br>
+        etudiant deuxieme annee
+      </p>
+    </div>
+  </div>
+
+  <div class="avis card shadow p-3" style="width: 22%; min-width: 280px; transition: transform 0.3s;">
+    <span class="fs-4">⭐⭐⭐⭐⭐</span>
+    <p class="mt-2">
+      j'aime ce que GID propose car GID propose des choses que j'aime donc j'aimerais bien que GID ne propose pas des choses que j'aime pas sinon j'aimerai plus GID car j'aime pas quand on me propose ce que j'aime pas.
+    </p>
+    <div class="d-flex align-items-center gap-3 mt-3">
+      <img src="ressources/one-piece-d-luffy-grey-minimalist-desktop-wallpaper.jpg" alt="" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+      <p class="mb-0">
+        <span class="fw-bold">Le bercail du salut</span><br>
+        etudiant deuxieme annee
+      </p>
+    </div>
+  </div>
+
+  <div class="avis card shadow p-3" style="width: 22%; min-width: 280px; transition: transform 0.3s;">
+    <span class="fs-4">⭐⭐⭐⭐</span>
+    <p class="mt-2">
+      j'aime ce que GID propose car GID propose des choses que j'aime donc j'aimerais bien que GID ne propose pas des choses que j'aime pas sinon j'aimerai plus GID car j'aime pas quand on me propose ce que j'aime pas.
+    </p>
+    <div class="d-flex align-items-center gap-3 mt-3">
+      <img src="ressources/one-piece-d-luffy-grey-minimalist-desktop-wallpaper.jpg" alt="" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+      <p class="mb-0">
+        <span class="fw-bold">Le bercail du salut</span><br>
+        etudiant deuxieme annee
+      </p>
+    </div>
+  </div>
+
+  <div class="avis card shadow p-3" style="width: 22%; min-width: 280px; transition: transform 0.3s;">
+    <span class="fs-4">⭐⭐</span>
+    <p class="mt-2">
+      j'aime ce que GID propose car GID propose des choses que j'aime donc j'aimerais bien que GID ne propose pas des choses que j'aime pas sinon j'aimerai plus GID car j'aime pas quand on me propose ce que j'aime pas.
+    </p>
+    <div class="d-flex align-items-center gap-3 mt-3">
+      <img src="ressources/one-piece-d-luffy-grey-minimalist-desktop-wallpaper.jpg" alt="" class="rounded-circle" style="width: 60px; height: 60px; object-fit: cover;">
+      <p class="mb-0">
+        <span class="fw-bold">Le bercail du salut</span><br>
+        etudiant deuxieme annee
+      </p>
+    </div>
+  </div>
+</div>
+  <h1 class="h1page">formulaire <span class="text-success police">d'inscription</span></h1> 
+  <form action="" class="bg-light p-4 rounded mx-auto" style="max-width: 900px; color: rgb(0, 0, 0);">
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="nom" class="form-label">Votre nom</label>
+        <input type="text" class="form-control" id="nom" placeholder="Ngounou">
+      </div>
+      <div class="col-md-6">
+        <label for="prenom" class="form-label">Votre prenom</label>
+        <input type="text" class="form-control" id="prenom" placeholder="Randy">
+      </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="lieuNaissance" class="form-label">Votre lieu de naissance</label>
+        <input type="text" class="form-control" id="lieuNaissance" placeholder="Bagangte">
+      </div>
+      <div class="col-md-6">
+        <label for="dateNaissance" class="form-label">Votre date de naissance</label>
+        <input type="date" class="form-control" id="dateNaissance">
+      </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="sexe" class="form-label">Votre sexe</label>
+        <select class="form-select" id="sexe">
+          <option value="garcon">garcon</option>
+          <option value="fille">fille</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label for="langue" class="form-label">Votre langue</label>
+        <select class="form-select" id="langue">
+          <option value="fr">francais</option>
+          <option value="eng">anglais</option>
+          <option value="all">allemand</option>
+          <option value="esp">espagnol</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="telephone" class="form-label">Votre numero de téléphone</label>
+        <input type="tel" class="form-control" id="telephone" placeholder="+237 672301988">
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">Votre email</label>
+        <input type="email" class="form-control" id="email" placeholder="ngounourandy@3gmail.com">
+      </div>
+    </div>
+
+    <div class="row g-3 mb-3">
+      <div class="col-md-6">
+        <label for="tuteurNom" class="form-label">Nom et prénom du tuteur(tutrice)</label>
+        <input type="text" class="form-control" id="tuteurNom" placeholder="ngadjeu sandrine">
+      </div>
+      <div class="col-md-6">
+        <label for="tuteurTel" class="form-label">Numéro du tuteur(tutrice)</label>
+        <input type="tel" class="form-control" id="tuteurTel" placeholder="">
+      </div>
+    </div>
+
+    <div class="mb-3" style="max-width: 50%;">
+      <label for="filiere" class="form-label">Votre filière</label>
+      <input type="text" class="form-control" id="filiere">
+    </div>
+
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label for="probleme" class="form-label">Avez-vous un problème ?</label>
+        <textarea class="form-control" id="probleme" rows="10" placeholder="Avez vous un probleme ?"></textarea>
+      </div>
+      <div class="col-md-6">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.8148310437623!2d9.738652573512626!3d4.058145446895789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610d8a7e1fb5f3%3A0xd33d3a8dc81ea6b5!2sUniversit%C3%A9%20De%20Douala%20(campus%202)!5e0!3m2!1sfr!2scm!4v1758660752288!5m2!1sfr!2scm" width="100%" height="100%" style="min-height:220px; border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </form>
+  <footer class="bg-light py-4 mt-5 w-100">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+        <img src="ressources/IMG-20250916-WA0083.png" alt="logo de gid" class="img-fluid" style="max-height: 80px;">
+      </div>
+      <div class="col-md-4">
+        <p class="mb-1">
+          <i class="fas fa-phone me-2"></i> Tél : 699 99 99 99 / 678 88 88 88
+        </p>
+        <p class="mb-1">
+          <i class="fas fa-envelope me-2"></i> Email : <a href="mailto:contact@univ-douala.cm">contact@univ-douala.cm</a>
+        </p>
+        <p class="mb-3">
+          <i class="fas fa-globe me-2"></i> Site web : <a href="https://www.univ-douala.cm" target="_blank" rel="noopener">www.univ-douala.cm</a>
+        </p>
+        <p>
+          <a href="ressources/DEUP_GID.jpg" target="_blank" rel="noopener" class="text-decoration-none">Clique sur le lien pour plus d'infos</a>
+        </p>
+      </div>
+      <div class="col-md-4 text-center text-md-end">
+        <h5 class="mb-3">Liens vers nos réseaux sociaux</h5>
+        <a href="#" class="text-decoration-none me-3 fs-4" aria-label="Facebook">
+          <i class="fab fa-facebook" style="color:#3b5998;"></i>
+        </a>
+        <a href="#" class="text-decoration-none me-3 fs-4" aria-label="Twitter">
+          <i class="fab fa-twitter" style="color:#1DA1F2;"></i>
+        </a>
+        <a href="#" class="text-decoration-none me-3 fs-4" aria-label="Instagram">
+          <i class="fab fa-instagram" style="color:#E1306C;"></i>
+        </a>
+        <a href="#" class="text-decoration-none me-3 fs-4" aria-label="LinkedIn">
+          <i class="fab fa-linkedin" style="color:#0077B5;"></i>
+        </a>
+        <a href="#" class="text-decoration-none fs-4" aria-label="GitHub">
+          <i class="fab fa-github" style="color:#333;"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+  
+</body>
+<script src="../frameworks/jquery/jquery-3.7.1.min.js"></script>
+<script src="../frameworks/bootstrap/dist/js/bootstrap.min.js"></script>
+</html>
